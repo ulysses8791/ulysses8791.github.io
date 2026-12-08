@@ -234,6 +234,28 @@ _Students must take the exam in the room assigned to their specific recitation s
 
 A *comprehensive* final examination will be given during the final examination period (December 14-18, 2026). The final examination may be scheduled on any day of finals week. Do not plan to leave University Park until after Friday, December 18, 2026. Students may access their final exam schedules on Monday, September 28, 2026, through their [LionPATH](https://lionpath.psu.edu) account.
 
+### Room Assignments for Final Exam on Thu, Dec 17 (8:00 AM – 9:50 AM)
+
+_Students must take the exam in the room assigned to their specific recitation section (listed below). Attempting to take the exam in the wrong room may result in denial of entry and/or a grade penalty._
+
+| Section | TA Name | Exam Room |
+| --- | --- | --- |
+| 001R | Davis, Austin (AHD5198) | 100 Thomas |
+| 002R | Qi, Kaichuan (KKQ5040) | 001 East Classroom Bldg |
+| 003R | Davis, Austin (AHD5198) | 100 Thomas |
+| 004R | Nguyen, Nguyen (NDN5109) | 100 Thomas |
+| 005R | Davis, Austin (AHD5198) | 100 Thomas |
+| 006R | Nguyen, Nguyen (NDN5109) | 100 Thomas |
+| 007R | Davis, Austin (AHD5198) | 100 Thomas |
+| 008R | Qi, Kaichuan (KKQ5040) | 001 East Classroom Bldg |
+| 009R | Nguyen, Nguyen (NDN5109) | 100 Thomas |
+| 010R | Qi, Kaichuan (KKQ5040) | 001 East Classroom Bldg |
+| 011R | Asarhasa, Ufuoma (UVA5039) | 100 Thomas |
+| 012R | Qi, Kaichuan (KKQ5040) | 001 East Classroom Bldg |
+| 013R | Asarhasa, Ufuoma (UVA5039) | 100 Thomas |
+| 014R | Qi, Kaichuan (KKQ5040) | 001 East Classroom Bldg |
+| 015R | Asarhasa, Ufuoma (UVA5039) | 100 Thomas |
+
 ### Conflict Final Exam
 
 Personal final exam schedules will be available through your [LionPATH](https://lionpath.psu.edu) account on Monday, September 28, 2026. Notification of conflicts is given on the student's final exam schedule.
